@@ -12,7 +12,7 @@
 
   <nav class="navbar">
     <div class="nav-content">
-      <div class="logo">LA<span>.</span></div>
+      <div class="logo">LA<span>&lt;/&gt;</span></div>
       <div class="nav-links">
         <a href="#home">Home</a>
         <a href="#habilidades">Habilidades</a>
@@ -40,13 +40,14 @@
       <span class="badge">JavaScript</span>
       <span class="badge">Node.js</span>
       <span class="badge">HTML5</span>
-      <span class="badge">CSS3</span>
+      <span class="badge">CSS</span>
       <span class="badge">Excel Avançado</span>
       <span class="badge">VBA</span>
       <span class="badge">PowerShell</span>
-      <span class="badge">Regex</span>
+      <span class="badge">Puppeteer</span>
       <span class="badge">APIs Rest</span>
       <span class="badge">Git / GitHub</span>
+      <span class="badge">PHP</span>
     </div>
   </section>
 
@@ -54,20 +55,27 @@
     <h2><i data-lucide="layers"></i> Projetos em Destaque</h2>
     <div class="grid">
       <div class="card">
-        <div class="card-icon"><i data-lucide="terminal"></i></div>
-        <h3>Automação de Chaves Office</h3>
-        <p>Script para varredura, validação e deduplicação de chaves, com salvamento automático e resiliência a interrupções.</p>
+        <div class="card-icon"><i data-lucide="scan-face"></i></div>
+        <h3>Sistema de Gestão para Academia</h3>
+        <p>
+        Plataforma completa para gestão de academias, com controle de alunos, treinos e mensalidades.
+        Destaque para o <strong>reconhecimento facial</strong>, que permite identificação automática de alunos,
+        registro de presença e maior segurança no acesso, tudo de forma rápida, moderna e integrada.
+        </p>
         <div class="tags">
-          <span>Node.js</span> <span>Regex</span>
+          <span>Node.js</span> <span>HTML5</span> <span>CSS</span> <span>JS</span> <span>API's</span> 
         </div>
       </div>
 
       <div class="card">
-        <div class="card-icon"><i data-lucide="table-2"></i></div>
-        <h3>Planilhas Inteligentes</h3>
-        <p>Sistemas automatizados em Excel para controle financeiro e análise de dados empresariais com dashboards.</p>
+        <div class="card-icon"><i data-lucide="bot"></i></div>
+        <h3>Bots e Automações com Node.js</h3>
+        <p>
+        Desenvolvimento de bots e rotinas automatizadas utilizando <strong>Node.js</strong>, <strong>JavaScript</strong> e <strong>Puppeteer</strong>,
+        voltados para automação de tarefas, coleta de dados, interação com sistemas web e redução de processos manuais.
+        </p>
         <div class="tags">
-          <span>Excel</span> <span>VBA</span>
+          <span>Node.js</span> <span>JavaScript</span> <span>Puppeteer</span> <span>Web Automation</span>
         </div>
       </div>
 
@@ -79,6 +87,16 @@
           <span>PowerShell</span> <span>Batch</span>
         </div>
       </div>
+
+       <div class="card">
+        <div class="card-icon"><i data-lucide="table-2"></i></div>
+        <h3>Planilhas Inteligentes</h3>
+        <p>Sistemas automatizados em Excel para controle financeiro e análise de dados empresariais com dashboards.</p>
+        <div class="tags">
+          <span>Excel</span> <span>VBA</span> 
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -87,15 +105,15 @@
     <div class="card contact-container">
       <p>Estou aberto a novos projetos e colaborações.</p>
       <div class="contact-links">
-        <a href="mailto:seuemail@email.com" class="contact-item">
+        <a href="mailto:seuemail@email.com" class="contact-item" target="_blank" rel="noopener noreferrer">
           <i data-lucide="mail"></i>
-          <span>seuemail@email.com</span>
+          <span>leo_valencio@hotmail.com</span>
         </a>
-        <a href="#" class="contact-item">
+        <a href="https://www.linkedin.com/in/leonam-alves-35395a244/" class="contact-item" target="_blank" rel="noopener noreferrer">
           <i data-lucide="linkedin"></i>
           <span>LinkedIn</span>
         </a>
-        <a href="#" class="contact-item">
+        <a href="https://github.com/LeonamAlves" class="contact-item" target="_blank" rel="noopener noreferrer">
           <i data-lucide="github"></i>
           <span>GitHub</span>
         </a>
@@ -104,11 +122,10 @@
   </section>
 
   <footer>
-    <p>© 2026 – Desenvolvido com foco e performance por Leonam Alves</p>
+    <p>© 2026 – Desenvolvido por Leonam Alves</p>
   </footer>
 
   <script>
-    // Inicializa os ícones
     lucide.createIcons();
   </script>
 </body>
