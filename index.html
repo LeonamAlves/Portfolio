@@ -5,15 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Leonam Alves | Desenvolvedor</title>
   <meta name="description" content="Portfólio de Leonam Alves – Desenvolvedor. Projetos, habilidades e contato." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
   <link rel="stylesheet" href="style.css">
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/lucide@1.94.0"></script>
 </head>
 <body>
+
+  <div class="blob-container" aria-hidden="true">
+    <div class="blob"></div>
+    <div class="blob"></div>
+  </div>
 
   <nav class="navbar">
     <div class="nav-content">
       <div class="logo">LA<span>&lt;/&gt;</span></div>
-      <div class="nav-links">
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+        <i data-lucide="menu"></i>
+      </button>
+      <div class="nav-links" id="nav-links">
         <a href="#home">Home</a>
         <a href="#habilidades">Habilidades</a>
         <a href="#projetos">Projetos</a>
@@ -105,7 +116,7 @@
     <div class="card contact-container">
       <p>Estou aberto a novos projetos e colaborações.</p>
       <div class="contact-links">
-        <a href="mailto:seuemail@email.com" class="contact-item" target="_blank" rel="noopener noreferrer">
+        <a href="mailto:leo_valencio@hotmail.com" class="contact-item">
           <i data-lucide="mail"></i>
           <span>leo_valencio@hotmail.com</span>
         </a>
@@ -127,10 +138,23 @@
 
   <script>
     lucide.createIcons();
+
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    function setMenu(open) {
+      navLinks.classList.toggle('open', open);
+      menuToggle.setAttribute('aria-expanded', open);
+      menuToggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    }
+
+    menuToggle.addEventListener('click', () => {
+      setMenu(!navLinks.classList.contains('open'));
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => setMenu(false));
+    });
   </script>
 </body>
-<div class="blob-container">
-  <div class="blob"></div>
-  <div class="blob"></div>
-</div>
 </html>

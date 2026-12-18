@@ -110,8 +110,17 @@ body {
   transition: color var(--speed);
 }
 
-.nav-links a:hover { 
-  color: var(--accent); 
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--text);
+  cursor: pointer;
+  padding: 0.5rem;
 }
 
 /* ================= HEADER ================= */
@@ -213,8 +222,15 @@ section {
 
 .card:hover {
   border-color: var(--accent);
-  transform: translateY(-8px);
   background: rgba(30, 41, 59, 0.9);
+}
+
+.card p {
+  margin-bottom: 0;
+}
+
+.contact-container p {
+  margin-bottom: 1.5rem;
 }
 
 .card-icon { 
@@ -297,7 +313,28 @@ footer {
 }
 
 @media (max-width: 48rem) {
-  .nav-links { display: none; }
+  .menu-toggle { display: flex; }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: var(--nav-height);
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    padding: 1rem 5%;
+    background: rgba(2, 6, 23, 0.95);
+    border-bottom: 1px solid var(--glass-border);
+  }
+
+  .nav-links.open { display: flex; }
+
+  .nav-links a {
+    margin-left: 0;
+    padding: 0.75rem 0;
+    font-size: 1rem;
+  }
+
   header { text-align: center; }
   .cta-buttons { justify-content: center; }
 }
