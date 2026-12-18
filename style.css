@@ -240,10 +240,60 @@ section {
 
 /* ================= SKILLS & BADGES ================= */
 
-.skill-card { 
-  display: flex; 
-  flex-wrap: wrap; 
-  gap: 0.8rem; 
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 2rem;
+}
+
+.skill-group {
+  padding: 2rem;
+}
+
+.skill-group-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  color: var(--accent);
+}
+
+.skill-group-header h3 {
+  color: var(--text);
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.skill-row {
+  margin-bottom: 1.1rem;
+}
+
+.skill-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-group .badge {
+  padding: 0.35rem 0.85rem;
+  font-size: 0.8rem;
+}
+
+.card .skill-note {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--glass-border);
+  font-size: 0.85rem;
 }
 
 .badge {
